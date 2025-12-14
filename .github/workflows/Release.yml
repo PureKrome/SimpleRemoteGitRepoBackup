@@ -53,7 +53,7 @@ jobs:
             ls -al ./artifacts/${{ matrix.runtime }}/
 
       - name: Publish artifacts
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: SimpleRemoteGitBackup.${{ env.RELEASE_VERSION }}.${{ matrix.runtime }}
           path: ./artifacts/${{ matrix.runtime }}/
